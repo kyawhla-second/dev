@@ -1,0 +1,5 @@
+W001: Connection Failed
+W002: Timeout
+W003: Invalid IP
+W004: Network Error
+W005: Print Failed

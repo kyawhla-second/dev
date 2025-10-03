@@ -1,0 +1,1 @@
+bluetooth_mac = "00:11:22:33:44:55"  # Replace with your printer's MAC

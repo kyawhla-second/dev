@@ -1,0 +1,4 @@
+Port: 9100 (Default)
+Protocol: Raw TCP
+Timeout: 5 seconds (Default)
+Buffer Size: 1024 bytes
